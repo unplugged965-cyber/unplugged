@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unplugged: hide YouTube Shorts, recommendations and Instagram Reels (free for Chrome and Edge)</title>
-  <meta name="description" content="Free Chrome and Edge extension that hides YouTube Shorts and recommendations, turns off autoplay, opens Instagram to your messages, blocks Reels and the TikTok feed, and limits binge-watching. Search, subscriptions and DMs keep working.">
+  <title>Unplugged: block YouTube Shorts, Reels, TikTok and Reddit feeds (free for Chrome and Edge)</title>
+  <meta name="description" content="Free Chrome and Edge extension that blocks YouTube Shorts, Instagram Reels and the TikTok and Reddit feeds, and sets time limits and breaks on any site you add. Search, subscriptions and DMs keep working.">
   <link rel="canonical" href="https://unplugged965-cyber.github.io/unplugged/">
   <link rel="icon" href="images/favicon-32.png">
   <link rel="stylesheet" href="styles.css">
@@ -12,11 +12,11 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Unplugged: Block YouTube Shorts, Reels & Recommendations",
+  "name": "Unplugged: Block YouTube Shorts, Reels, TikTok & Reddit",
   "alternateName": "Unplugged",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome, Edge, Brave, Opera (Windows, macOS, Linux, ChromeOS)",
-  "description": "A free browser extension that hides YouTube Shorts and recommendations, turns off autoplay, opens Instagram to your messages and blocks Reels and Explore, blocks TikTok or just its For You feed, and limits binge-watching. Search, subscriptions and messages keep working. No account, no data collected.",
+  "description": "A free browser extension that hides YouTube Shorts and recommendations, turns off autoplay, opens Instagram to your messages and blocks Reels and Explore, blocks TikTok or just its For You feed, and can block the Reddit feed. It also sets daily time limits and short breaks on any site you add, and limits binge-watching. Search, subscriptions and messages keep working. No account, no data collected.",
   "url": "https://unplugged965-cyber.github.io/unplugged/",
   "downloadUrl": "https://chromewebstore.google.com/detail/eoijdcgidkcdkompnmimapkinnhkfabk",
   "installUrl": [
@@ -37,8 +37,10 @@
     "Open Instagram to messages",
     "Block Instagram Reels and Explore",
     "Block TikTok or its For You feed",
+    "Block the Reddit home feed",
+    "Daily time limits and breaks on any site you add",
     "Episode limits for streaming sites",
-    "24-hour lock on loosening settings",
+    "Optional 24-hour lock on loosening settings",
     "Block adult and gambling sites"
   ]
 }
@@ -59,14 +61,16 @@
 
       <div class="hero">
         <div>
+          <!-- New Year line: take out at the end of January -->
+          <p class="season">New Year's resolution: stop scrolling? <a href="faq.html#new-year">Start here</a></p>
           <h1>Keep the messages.<br>Lose the feed.</h1>
-          <p>Unplugged is a free browser extension that keeps the useful parts of YouTube and Instagram and removes the feeds built to keep you scrolling. It can also stop one episode from rolling into the next.</p>
+          <p>Unplugged is a free browser extension that keeps the useful parts of YouTube, Instagram and Reddit and removes the feeds built to keep you scrolling. On any other site, it can give you a time limit and regular breaks.</p>
           <div class="cta">
             <a class="button" href="https://chromewebstore.google.com/detail/eoijdcgidkcdkompnmimapkinnhkfabk">Add to Chrome, it's free</a>
             <a class="button" href="https://microsoftedge.microsoft.com/addons/detail/unplugged/jklimkahbjkogeniejanmfclijeolmbo">Add to Edge</a>
             <a class="button ghost" href="#features">See what it does</a>
           </div>
-          <span class="small-note">Works in Chrome and Edge, and in Brave and Opera through the Chrome Web Store. No account needed.</span>
+          <span class="small-note">Works in Chrome and Edge, and in Brave and Opera through the Chrome Web Store. The Chrome Web Store always has the newest version, and Edge can install it too. No account needed.</span>
         </div>
         <img class="logo" src="images/logo-512.png" width="280" height="280" alt="Unplugged logo: a plug pulled out of its socket">
       </div>
@@ -99,6 +103,25 @@
             </ul>
           </article>
           <article class="card">
+            <h3>Reddit</h3>
+            <ul>
+              <li>Off until you turn it on in the settings</li>
+              <li>The Home, Popular and All feeds are blocked</li>
+              <li>Search still works, and posts from Google or a friend open without a pause</li>
+              <li>A 1-minute break every 5 minutes, and a daily time limit</li>
+              <li>Messages, writing a post and your settings never count</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Time limits for any site</h3>
+            <ul>
+              <li>Add sites like x.com or facebook.com yourself</li>
+              <li>A 1-minute break every 5 minutes, with a countdown</li>
+              <li>One daily limit for all of them together</li>
+              <li>You can change both the breaks and the limit</li>
+            </ul>
+          </article>
+          <article class="card">
             <h3>Episode limits</h3>
             <ul>
               <li>For anime and other streaming sites you add yourself</li>
@@ -128,7 +151,7 @@
           </article>
           <article class="card">
             <h3>A lock for weak moments</h3>
-            <p>Stricter settings apply at once. Looser ones, including turning the lock off, wait 24 hours.</p>
+            <p>Turn on the settings lock, and any change that makes Unplugged looser waits 24 hours, including turning the lock off. Stricter changes still apply at once.</p>
           </article>
         </div>
       </div>
@@ -158,7 +181,7 @@
     <section aria-labelledby="private-heading">
       <div class="wrap narrow">
         <h2 id="private-heading">Private by design</h2>
-        <p>Everything stays on your computer. Unplugged has no account, no servers and no analytics, and it never sends your data anywhere. Site blocking happens inside your browser from lists built into the extension. Its scripts run on YouTube, Instagram and TikTok, and on another site only after you add it and allow it. <a href="privacy.html">Read the privacy policy</a>.</p>
+        <p>Everything stays on your computer. Unplugged has no account, no servers and no analytics, and it never sends your data anywhere. Site blocking happens inside your browser from lists built into the extension. Its scripts run on YouTube, Instagram and TikTok. They run on Reddit or any other site only after you turn it on or add it, and allow it. <a href="privacy.html">Read the privacy policy</a>.</p>
       </div>
     </section>
 
@@ -176,7 +199,7 @@
 
   <footer class="bottom">
     <div class="wrap row">
-      <span>Unplugged is not affiliated with YouTube, Instagram, TikTok or any streaming site. Blocklists from The Block List Project.</span>
+      <span>Unplugged is not affiliated with YouTube, Instagram, TikTok, Reddit or any other site it works on. Blocklists from The Block List Project.</span>
       <nav aria-label="Footer">
         <a href="faq.html">Questions</a>
         <a href="privacy.html">Privacy</a>
